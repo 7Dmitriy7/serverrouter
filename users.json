@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1772479282699,
+    "email": "eblan4@mail.ru",
+    "password": "$2a$10$Z48QMTJxzUmlFgwtadsC6.08.kv2xUFWdgtc6E99hKPhBDUwXbtdK",
+    "age": null,
+    "createdAt": "2026-03-02T19:21:22.699Z"
+  },
+  {
+    "id": 1772480327885,
+    "email": "eblan@mail.ru",
+    "password": "$2a$10$EfBbgjq3fhIwwnfDlWy5OO7Ho29Pye1vB6a3NjGbshtviqqfc8FPW",
+    "age": null,
+    "createdAt": "2026-03-02T19:38:47.885Z"
+  },
+  {
+    "id": 1772480623827,
+    "email": "eblan1@mail.ru",
+    "password": "$2a$10$6b2HI8A0eoR9aKCToopFFOi.f/idvf01VWghVeSLMES4sri01h3hW",
+    "age": null,
+    "createdAt": "2026-03-02T19:43:43.827Z"
+  },
+  {
+    "id": 1772480632324,
+    "email": "eblan10@mail.ru",
+    "password": "$2a$10$GU8qzEfC0rNSEuGXXXL//.fdG8OlCsxiahTY7Io1GqzTfgtEiWhLO",
+    "age": null,
+    "createdAt": "2026-03-02T19:43:52.324Z"
+  },
+  {
+    "id": 1772480823431,
+    "email": "eblan11@mail.ru",
+    "password": "$2a$10$kYGVA9Jqj5QQHgRFFAGLG.knz0A8CVtdy/zjo.b4mcCOQvTLqo/wW",
+    "age": null,
+    "createdAt": "2026-03-02T19:47:03.431Z"
+  },
+  {
+    "id": 1772519494023,
+    "email": "eblan34@mail.ru",
+    "password": "$2a$10$zmqKi4ltsukVjQvZbRU4yOCQi7HvoyE54/YU7H9CaGjwCBFcy8cLa",
+    "age": null,
+    "createdAt": "2026-03-03T06:31:34.023Z"
+  },
+  {
+    "id": 1772519792072,
+    "email": "eblan35@mail.ru",
+    "password": "$2a$10$AwsyXGSB29sOgkDBScTC7eVT2shqMcGFpql6KolJk6u/HZZbcMCqa",
+    "age": null,
+    "createdAt": "2026-03-03T06:36:32.072Z"
+  },
+  {
+    "id": 1772519941606,
+    "email": "eblan36@mail.ru",
+    "password": "$2a$10$9KaQf5aqnoqgDi5JyMFow.wHkyEX2CTJcggkNk71T2d45z44MTWke",
+    "age": null,
+    "createdAt": "2026-03-03T06:39:01.606Z"
+  },
+  {
+    "id": 1772533451157,
+    "email": "e@mail.ru",
+    "password": "$2a$10$InKwsGna8V1Ps90XgCIUouWb/7xIQKEvzYeAPXt9zzmSMhcLxJGMW",
+    "age": null,
+    "createdAt": "2026-03-03T10:24:11.157Z"
+  },
+  {
+    "id": 1772534981037,
+    "email": "eb@mail.ru",
+    "password": "$2a$10$jBfuy5mSpzfco3kPXOk3su/X2Y3.1ZC8OvhEP5CXjcdWcw4XLZ04C",
+    "age": null,
+    "createdAt": "2026-03-03T10:49:41.037Z"
+  }
+]
